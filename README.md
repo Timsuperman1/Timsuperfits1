@@ -14,7 +14,7 @@ Pinging textures/outfits from data folder
 ### Example
 ```lua
 callback = function(tex) models.model.root:setPrimaryTexture("CUSTOM",tex) end
-receiver = function(chunk,max) host:setActionbar(string.format("recieved: %d max: %d") end
+receiver = function(chunk,max) host:setActionbar(string.format("recieved: %d max: %d",chunk,max)) end
 ```
 - 4:Paste the following snippit into ur `script.lua` u can change the page to any page you desire
 
