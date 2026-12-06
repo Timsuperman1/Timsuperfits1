@@ -13,7 +13,7 @@ Pinging textures/outfits from data folder
 - 3:Paste the following snippit into ur `script.lua` u can change the page to any page you desire
 
 ```lua
-local Timfits = require("timfits")
+local Timfits = require("timFits")
 
 local page = action_wheel:newPage()
 action_wheel:setPage(page)
