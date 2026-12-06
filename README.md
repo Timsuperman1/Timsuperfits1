@@ -10,7 +10,13 @@ Pinging textures/outfits from data folder
 └─── data\
 └─── timFits
 
-- 3:Paste the following snippit into ur `script.lua` u can change the page to any page you desire
+3: configure the functions in timFits.lua 
+### Example
+```lua
+callback = function(tex) models.model.root:setPrimaryTexture("CUSTOM",tex) end
+receiver = function(chunk,max) host:setActionbar(string.format("recieved: %d max: %d") end
+```
+- 4:Paste the following snippit into ur `script.lua` u can change the page to any page you desire
 
 ```lua
 local Timfits = require("timFits")
