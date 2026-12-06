@@ -18,5 +18,5 @@ local Timfits = require("timFits")
 local page = action_wheel:newPage()
 action_wheel:setPage(page)
 
-Timfits:initialize("Timfits",page)
+Timfits:initialize("timFits",page)
 ```
